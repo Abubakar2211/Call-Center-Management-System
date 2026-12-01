@@ -43,7 +43,7 @@ namespace Call_Center_Management_System.Controllers
         {
             try
             {
-                var role = await _roleManager.FindByIdAsync(model.role);
+                var role = await _roleManager.FindByNameAsync(model.role);
                 if (role == null)
                     return NotFound(new { message = "Role not found." });
 
